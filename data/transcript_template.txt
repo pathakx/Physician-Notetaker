@@ -1,0 +1,135 @@
+Physician: Good morning, [Patient Name]. How are you feeling today?
+
+Patient: [Initial response about current condition]
+
+Physician: I understand you [reason for visit]. Can you walk me through what happened?
+
+Patient: [Detailed description of incident/symptoms]
+
+Physician: [Follow-up question about specific symptoms or timeline]
+
+Patient: [Response with more details]
+
+Physician: Were you [specific question about circumstances]?
+
+Patient: [Yes/No with explanation]
+
+Physician: What did you feel immediately after [incident]?
+
+Patient: [Description of immediate symptoms]
+
+Physician: Did you seek medical attention at that time?
+
+Patient: [Description of initial medical care if any]
+
+Physician: How did things progress after that?
+
+Patient: [Timeline of symptom progression and treatment]
+
+Physician: Are you still experiencing [symptoms] now?
+
+Patient: [Current status and remaining symptoms]
+
+Physician: Have you noticed any other effects, like [specific symptoms to check]?
+
+Patient: [Response about additional symptoms or impacts]
+
+Physician: How has this impacted your daily life? Work, hobbies, anything like that?
+
+Patient: [Description of functional impact]
+
+[Note: Physical Examination Conducted]
+
+Physician: Let me do a physical examination to check [specific areas]. [Description of examination findings]
+
+Physician: Everything looks [assessment]. Your [body part] has [finding]. There's [presence/absence] of [specific sign].
+
+Patient: [Response to findings]
+
+Physician: [Prognosis statement]. Given your progress, I'd expect [recovery timeline]. There are [signs/no signs] of [long-term impact].
+
+Patient: [Relief/concern expression]
+
+Physician: [Reassurance and additional information]
+
+Patient: [Follow-up question about future]
+
+Physician: [Answer about long-term outlook and recommendations]
+
+Patient: Thank you, doctor. I appreciate it.
+
+---
+
+# Guidelines for Creating Your Own Transcript:
+
+## 1. Speaker Labels
+- Start each line with "Physician:" or "Patient:"
+- Use "Note:" for clinical notes or observations
+
+## 2. Patient Information
+- Include patient name in conversation (Ms./Mr./Mrs. [Name])
+- Mention specific dates and times when relevant
+
+## 3. Medical Content to Include
+- **Symptoms**: Pain descriptions, discomfort, functional limitations
+- **Diagnosis**: Medical conditions, injuries, or suspected issues
+- **Treatment**: Medications, therapies, procedures mentioned
+- **Timeline**: When symptoms started, progression over time
+- **Tests/Examinations**: Any diagnostic tests or physical exams
+- **Prognosis**: Expected recovery time and long-term outlook
+
+## 4. Natural Conversation Flow
+- Ask follow-up questions
+- Include patient emotions and concerns
+- Add realistic details (dates, locations, circumstances)
+- Show symptom progression over time
+
+## 5. Key Medical Phrases to Include (Examples)
+- "I've been experiencing [symptom]"
+- "It started [timeframe] ago"
+- "The pain is [severity/description]"
+- "I went to [medical facility]"
+- "They diagnosed me with [condition]"
+- "I've been taking [medication]"
+- "It's gotten [better/worse]"
+- "I'm concerned about [specific worry]"
+
+## 6. SOAP Note Elements
+For complete SOAP note generation, ensure you include:
+- **Subjective**: Patient's reported symptoms and history
+- **Objective**: Physical examination findings
+- **Assessment**: Diagnosis and severity
+- **Plan**: Treatment recommendations and follow-up
+
+## 7. Sentiment Indicators
+For accurate sentiment analysis, include:
+- Patient expressions of anxiety or concern
+- Reassuring statements from physician
+- Relief or gratitude from patient
+- Questions seeking reassurance
+
+## 8. Example File Naming
+- `patient_interview_[date].txt`
+- `medical_consultation_[condition].txt`
+- `follow_up_visit_[name].txt`
+
+## 9. Format Requirements
+- Plain text (.txt) file
+- UTF-8 encoding
+- One statement per line
+- Clear speaker labels
+
+## 10. Privacy Note
+⚠️ **IMPORTANT**: This system is for demonstration/educational purposes only.
+- Do not use with real patient data
+- Ensure HIPAA compliance in production
+- Anonymize any test data
+- Remove identifying information
+
+---
+
+Save your transcript as a .txt file and process it with:
+```bash
+cd src
+python main_pipeline.py --input path/to/your/transcript.txt --output path/to/output.json
+```
